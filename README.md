@@ -1,6 +1,9 @@
-# Stackoptica-Frontend
-Vue Frontend of Stackoptica
+# Polaroptica-Frontend
+Vue Frontend of Polaroptica
 
+# DEPRECATED
+
+Here is the link to the [`new version`](https://github.com/ypollet/Polaroptica) using shared librairies for Optica Viewers
 
 ## Requirements
 
